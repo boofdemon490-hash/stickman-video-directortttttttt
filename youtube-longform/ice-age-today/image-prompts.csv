@@ -1,0 +1,78 @@
+id,section,type,prompt,used_for,status
+P01,Hero poses,Hero,"Hero: Standing, three-quarter view facing left, worried surprised face, one hand raised as if feeling cold air.",Done in the test scene,done
+P02,Hero poses,Hero,"Hero: Standing front view, arms wrapped around himself, shivering, small puff of breath, worried eyebrows.","Cold reactions, ch. 0–1, 3b",todo
+P03,Hero poses,Hero,"Hero: Standing three-quarter view facing right, holding a smartphone in front of his face with both hands, shocked expression.","Phone and headlines, ch. 0",todo
+P04,Hero poses,Hero,"Hero: Sitting on the floor wrapped in a thick grey blanket, only his head with beanie showing, holding a mug.","Blanket night, ch. 1, 3b",todo
+P05,Hero poses,Hero,"Hero: Walking side view facing right, mid-stride, one arm swinging.","Walk-ins, migration, outro",todo
+P06,Hero poses,Hero,"Hero: Walking side view facing right, carrying a brown suitcase in one hand and a backpack on his back.","Moving south, ch. 3c, 5, outro",todo
+P07,Hero poses,Hero,"Hero: Standing facing left, holding an empty shopping basket, sad confused face.","Empty supermarket, ch. 3",todo
+P08,Hero poses,Hero,"Hero: Standing front view, pointing up and to the right with one hand like a presenter explaining, friendly expression.","Explainer moments, ch. 2, 7, 10",todo
+P09,Hero poses,Hero,"Hero: Standing three-quarter view facing left, holding a big folded paper map open with both hands, thinking.","Planning, ch. 3c, 8",todo
+P10,Hero poses,Hero,"Hero: Standing front view, both hands on his head, mouth open in alarm.","Big reveals: ice wall, NO card",todo
+P11,Hero poses,Hero,"Hero: Sitting on a simple wooden bench, side view facing right, looking up at the sky, calm thoughtful face.",Ch. 10 reflection,todo
+P12,Hero poses,Hero,"Hero: Old version of the hero: same design but with a long white beard, holding a walking stick, standing three-quarter view facing left.","Year 1,000 descendant, ch. 6",todo
+P13,Hero poses,Hero,"Hero: Standing front view, waving at the viewer with one hand, big friendly smile.",End screen,todo
+P14,Hero poses,Hero,"Hero: Crouching three-quarter view facing left, looking at a tiny dead plant on the ground, sad face.","Frozen crops, ch. 3, 3c",todo
+P15,Hero poses,Hero,"Hero: Standing side view facing right, leaning into strong wind, scarf blowing sideways behind him, squinting.","Ice-edge winds, ch. 5",todo
+R01,Props,Prop,"A single tall vintage wall thermometer, cream rounded backing board, tick marks, completely EMPTY clear glass tube, red bulb at the bottom, straight-on front view.",Done in the test scene,done
+R02,Props,Prop,"A round analog pressure gauge with a cream dial, a red zone on the left and green zone on the right, a single black needle pointing straight up, brass rim, front view.","Gas pressure, ch. 3b",todo
+R03,Props,Prop,"A small cozy candle in a simple brass holder with a warm glowing flame, front view.","Blanket night, ch. 1",todo
+R04,Props,Prop,"A wall calendar page showing a month grid, red header strip with no text, one square circled in red, front view.","July date, ch. 0",todo
+S00a,0. Cold open,Scene,"Interior of a small apartment room at early morning: dusty-lavender walls, peach wooden floor, a large white double window in the middle whose glass is pale icy blue, cream cast-iron radiator under the window. Empty room, no people.",Done in the test scene,done
+S00b,0. Cold open,Scene,"Close-up of a smartphone lying on a bedside table, its screen glowing blue-white, cold morning window light, frost on the table edge. The phone screen shows abstract news cards with no readable text.",Headlines,todo
+S00c,0. Cold open,Scene,"View of planet Earth from space, the northern continents dusted white with snow, a thin glowing blue atmosphere, dark navy starry background.","Six degrees cooler, title card",todo
+S01a,1. Day 1,Scene,"Cutaway cross-section of a five-storey old brick apartment building in winter showing rooms, radiators and pipes inside the walls, some pipes covered in frost and one cracked pipe spraying ice, a boiler glowing in the basement.",Frozen pipes,todo
+S01b,1. Day 1,Scene,"City street in July buried in sudden snow: green summer trees coated in ice, cars buried, a city bus stuck sideways, no people, grey morning light.",Nothing moves,todo
+S01c,1. Day 1,Scene,"Airport runway at a snowy morning: several white passenger jets parked and frozen with icicles, snow drifts, departure gate windows glowing.",Flights cancelled,todo
+S01d,1. Day 1,Scene,"Night city skyline seen from above: half of the city has its lights out in darkness, the other half still glows warm yellow, power lines in the foreground sagging with ice.",Grid fails,todo
+S01e,1. Day 1,Scene,"Cozy dim living room at night lit by a single candle on a small table, blankets piled on a sofa, frost on the window behind, empty space on the left for a character.",One warm room,todo
+S02a,2. Week 1,Scene,"Wide snowy landscape of northern forests and fields under a pale weak summer sun high in the sky, the sunlight looks thin and cold, snow everywhere.",Weak summers,todo
+S02b,2. Week 1,Scene,"Cross-section diagram-style illustration of the ground showing many stacked horizontal layers of snow, each slightly different shade of white and pale blue, brown soil at the bottom, sky above.","Snow layers, Rule 1",todo
+S02c,2. Week 1,Scene,"Sunlight rays coming down onto a bright white snowfield and bouncing back up into the sky, drawn as clear soft yellow light beams, no text.",Albedo explainer,todo
+S03a,3. Month 1,Scene,"Inside a grocery store with completely empty shelves, a few scattered price tags with no text, cold fluorescent light, one abandoned shopping cart.",Empty shelves,todo
+S03b,3. Month 1,Scene,"A large farm field of corn plants in summer turned dark and wilted by frost, a red barn in the distance, grey sky, frost on the ground.",Crops die,todo
+S03c,3. Month 1,Scene,"Old-fashioned early 1800s New England farm in June with snow lying on green fields and on a wooden barn roof, a farmer's house, an orange hazy volcanic sky, muted sepia tint.",1816,todo
+S03d,3. Month 1,Scene,"A tropical volcano erupting a huge column of grey ash high into the sky over the ocean, seen from far away.",Tambora,todo
+S03e,3. Month 1,Scene,"Kitchen pantry shelves neatly packed with sacks and jars of rice, beans and oats, warm light, frosty window at the side.",Dry food,todo
+S03f,3. Month 1,Scene,"Simple stylized world map in soft colors with the northern farming regions (American Midwest, Canadian prairies, Ukraine, Russia, northern China) drawn as golden wheat-colored areas, oceans pale blue, no labels.",Breadbasket map,todo
+S3ba,3b. Winter 1,Scene,"Night street of a snowy city with snow piled up to the second floor windows of apartment buildings, a tunnel dug through the snow to a front door, warm lit windows, navy blue night, falling snow.",Winter 1,todo
+S3bb,3b. Winter 1,Scene,"Long row of city buildings at night with yellow gas pipes running along the ground in front of them, every window lit, deep snow, navy sky.",Gas demand,todo
+S3bc,3b. Winter 1,Scene,A wide frozen river in a city in winter with people walking across the ice and a delivery truck driving on an ice road marked with small flags.,Ice roads,todo
+S3ca,3c. Spring 2,Scene,"Suburban street in April still completely buried in snow, snowbanks taller than the parked cars, bare trees, pale spring sky, a for-sale sign half buried (sign with no text).",Spring never comes,todo
+S3cb,3c. Spring 2,Scene,"Highway seen from above with a long line of cars, pickup trucks and moving trucks driving south through a snowy landscape toward a brighter horizon.",First migration,todo
+S3cc,3c. Spring 2,Scene,"Kitchen table seen from above with a paper map, a pencil, a cup of tea and a notebook, cold window light.",Planning,todo
+S04a,4. Year 1,Scene,"Stylized map of the North Atlantic Ocean with a glowing warm orange-red ocean current flowing from the Gulf of Mexico up toward Britain and Norway, and a deep blue current returning south. No labels.",Europe's heater,todo
+S04b,4. Year 1,Scene,"The same North Atlantic map style but the warm current is broken and faded, and white sea ice spreads down toward the coasts of Britain and Norway. No labels.",Heater stalls,todo
+S04c,4. Year 1,Scene,"European riverside city in deep winter, a wide frozen river with small boats stuck in the ice, snow on rooftops, grey stormy sky, a generic clock-tower building silhouette (not a real landmark).",European winter,todo
+S04d,4. Year 1,Scene,Arctic landscape at twilight: endless flat white ice and snow under a dark blue sky with faint green aurora.,Arctic cold,todo
+S05a,5. Years 10–100,Scene,"Cross-section diagram showing fluffy white snow at the top, grainy grey-white firn in the middle and solid deep-blue glacier ice at the bottom, with tiny air bubbles. No labels.",Snow to ice,todo
+S05b,5. Years 10–100,Scene,"A massive glacier tongue slowly flowing down a valley, cracked blue crevasses, rocks being dragged under it, cold blue light.",Ice flows,todo
+S05c,5. Years 10–100,Scene,"Stylized globe view of the top of the world (North Pole view) with two growing white ice domes, one over Hudson Bay in Canada and one over Scandinavia. No labels.",Ice sheet centers,todo
+S05d,5. Years 10–100,Scene,"Bleak frozen plain in front of a distant towering white ice wall on the horizon, wind blowing snow across the ground, a few dead shrubs, pale sky.",Ice edge (with P15),todo
+S06a,"6. Year 1,000",Scene,"A colossal white-blue ice sheet wall advancing over a modern city, skyscrapers at its edge tilting and crumbling, debris pushed in front of it, dramatic sky.",Ice arrives (thumbnail art),todo
+S06b,"6. Year 1,000",Scene,"Stylized map of North America with a large white ice sheet covering Canada and reaching down over the Great Lakes, Ohio, Indiana, Illinois, northern Pennsylvania, northern New Jersey and Long Island. No labels.",Ice extent map,todo
+S06c,"6. Year 1,000",Scene,"A Chicago-like lakeside skyline with a tall black skyscraper, dwarfed next to an enormous ice cliff more than twice its height.",Chicago,todo
+S06d,"6. Year 1,000",Scene,"Long Island-like coastline seen from above: a long ridge of rocks, gravel and rubble along the coast with the edge of a white ice sheet just to the north, ocean to the south.",New York at the edge,todo
+S06e,"6. Year 1,000",Scene,"Stylized map of Europe with a white ice sheet covering Norway, Sweden, Finland, the Baltic Sea, northern Germany, northern Poland and most of Britain. No labels.",Europe ice map,todo
+S06f,"6. Year 1,000",Scene,"Cross-section of the Earth's crust under a giant ice dome, the ground bending downward beneath the weight of the ice like a dent, rock layers curving. No labels.",Land sinks,todo
+S06g,"6. Year 1,000",Scene,"A gigantic meltwater lake trapped against a towering ice wall, the lake stretching to the horizon, small icebergs floating in it.",Lake Agassiz,todo
+S07a,7. Oceans,Scene,"Coastal cliff cross-section with a town on top, the sea level dropped far below its old level, exposed wet rocks and sand where water used to be. No labels.",Sea level −120 m,todo
+S07b,7. Oceans,Scene,"Stylized map of the North Sea region where the sea has drained and green-brown land connects Britain to mainland Europe, with rivers crossing it. No labels.",Doggerland,todo
+S07c,7. Oceans,Scene,Stylized map showing Alaska and Siberia joined by a wide land bridge of tundra where the Bering Strait used to be. No labels.,Beringia,todo
+S07d,7. Oceans,Scene,"Stylized map of Southeast Asia where low sea level has merged Sumatra, Java and Borneo with the mainland into one landmass. No labels.",Sundaland,todo
+S07e,7. Oceans,Scene,"A big cargo ship and a port with cranes stranded on dry sand far from the sea, the ocean visible as a thin blue line on the horizon.",Ports stranded,todo
+S07f,7. Oceans,Scene,"Stylized map of Florida with the original peninsula outlined and much wider exposed land shelf around it in a lighter sand color, ocean pale blue. No labels.",Florida widens,todo
+S7ba,7b. South,Scene,Snow-capped Andes mountains with huge glaciers spilling down into green valleys of Patagonia.,Andes,todo
+S7bb,7b. South,Scene,"Stylized map of Australia joined to Tasmania and New Guinea by exposed land, interior dusty orange, no labels.",Australia,todo
+S08a,8. Where everyone goes,Scene,"Stylized globe showing white ice in the north, tan dry lands in the middle and a lush green band around the equator, with dotted lines of tiny travellers moving south.",Migration,todo
+S08b,8. Where everyone goes,Scene,"Desert sand dunes spreading into dry grassland under a hazy dusty sky, a dust storm on the horizon.",Colder = drier,todo
+S08c,8. Where everyone goes,Scene,"A crossroads with two wooden signposts in a warm landscape, one pointing toward a sunny dry desert and one toward a green rainy valley (signs with no text).",Rule 5,todo
+S08d,8. Where everyone goes,Scene,"A huge bustling tropical city on the coast with green hills, many apartment towers, warm sunlight, busy harbor.",New megacities,todo
+S09a,9. Life,Scene,"A village of large glowing greenhouses spread across a snowy landscape, green plants visible inside, warm light at dusk.",Greenhouses,todo
+S09b,9. Life,Scene,Herd of reindeer and a few musk oxen crossing a snowy plain with low hills.,Animals,todo
+S09c,9. Life,Scene,"A fishing boat on a cold grey-green sea hauling in a full net of fish, seagulls above.",Fisheries,todo
+S09d,9. Life,Scene,"Ice age people in fur clothing sitting around a campfire at the mouth of a rock shelter, snowy landscape outside, warm firelight.",Ancestors survived,todo
+S10a,10. Could it happen?,Scene,Simple space illustration of the Sun and Earth with Earth's slightly oval orbit drawn as a dotted line and Earth's tilted axis shown as a thin line through it.,Orbit cycles,todo
+S10b,10. Could it happen?,Scene,"A tall cylinder of Greenland ice core lying on a lab table, with visible layered bands, cold blue lab lighting.",Ice core evidence,todo
+S10c,10. Could it happen?,Scene,"A calm park at golden hour with a wooden bench, green trees and a clear sky, peaceful mood.",Honest answer (with P11),todo
+S11a,11. Outro,Scene,"A long empty road leading toward a warm orange sunset over green hills, snow fading out behind in the foreground.",Ending,todo
