@@ -29,9 +29,15 @@
   },
   {
    "start": 17.25,
-   "end": 21.85,
+   "end": 20.15,
    "shot": "s05-no-plan",
-   "action": "Nervous Gus shrugs both palms out on \"didn't plan any of it\", lowers them, then tilts his head on \"Not one single part\"."
+   "action": "Nervous Gus shrugs both palms out on \"didn't plan any of it\", then lowers them."
+  },
+  {
+   "start": 20.15,
+   "end": 21.85,
+   "shot": "s05b-not-one-part",
+   "action": "Gus shakes his head left then right on \"Not one single part\"."
   },
   {
    "start": 21.85,

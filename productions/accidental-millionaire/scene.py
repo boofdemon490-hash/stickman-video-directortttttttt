@@ -71,8 +71,11 @@ def shots():
         dict(id='s04-millionaire', start=13.85, end=17.25, plate='street',
              cam=[(13.85, (930, 400, 1.5)), (15.85, (950, 392, 1.62)), (16.15, (958, 388, 1.8)), (17.25, (958, 388, 1.82))],
              gus=dict(view='three_quarter', mirror=False, scale=.55)),
-        dict(id='s05-no-plan', start=17.25, end=21.85, plate='street',
-             cam=[(17.25, (950, 380, 1.62)), (21.85, (952, 382, 1.7))],
+        dict(id='s05-no-plan', start=17.25, end=20.15, plate='street',
+             cam=[(17.25, (950, 392, 1.62)), (20.15, (952, 392, 1.68))],
+             gus=dict(view='front', mirror=False, scale=.55)),
+        dict(id='s05b-not-one-part', start=20.15, end=21.85, plate='street',
+             cam=[(20.15, (955, 390, 2.1)), (21.85, (955, 394, 2.2))],
              gus=dict(view='front', mirror=False, scale=.55)),
         dict(id='s06-duck-river', start=21.85, end=25.9, plate='street',
              cam=[(21.85, (720, 260, 1.45)), (22.4, (720, 260, 1.45)), (24.9, (880, 410, 1.42)), (25.9, (885, 412, 1.42))],
@@ -112,7 +115,9 @@ def expression(shot_id, t):
     if shot_id == 's04-millionaire':
         return ('smug' if t >= 15.9 else None), -5 * pulse(t, 15.95, .1, .15, .35)
     if shot_id == 's05-no-plan':
-        return 'nervous', -6 * pulse(t, 20.25, .12, .45, .35)
+        return 'nervous', 0.0
+    if shot_id == 's05b-not-one-part':     # small head shake on "Not one single part"
+        return 'nervous', -6 * pulse(t, 20.3, .12, .3, .25) + 6 * pulse(t, 20.95, .12, .3, .3)
     if shot_id in ('s06-duck-river', 's07-huge', 's10-back-to-window'):
         return None, 0.0
     if shot_id == 's08-stupid':

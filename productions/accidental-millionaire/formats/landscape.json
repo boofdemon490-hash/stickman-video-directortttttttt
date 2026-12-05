@@ -51,10 +51,21 @@
   {
    "id": "s05-no-plan",
    "start": 17.25,
-   "end": 21.85,
+   "end": 20.15,
    "composition": "Medium on Gus (front) on the mound, duck river behind left.",
-   "action": "Nervous Gus shrugs both palms out on \"didn't plan any of it\", lowers them, then tilts his head on \"Not one single part\".",
+   "action": "Nervous Gus shrugs both palms out on \"didn't plan any of it\", then lowers them.",
    "camera": "Near-static hold with a very slow push for reading the shrug.",
+   "transition": "Cut on the stress line \"Not one single part\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s05b-not-one-part",
+   "start": 20.15,
+   "end": 21.85,
+   "composition": "Face close-up of nervous Gus, duck river soft behind.",
+   "action": "Gus shakes his head left then right on \"Not one single part\".",
+   "camera": "Close hold with a slight creep-in so the head shake carries the beat.",
    "transition": "Cut to the duck river on \"Every good thing\".",
    "protagonist": "present",
    "asset_inputs": []
@@ -159,6 +170,7 @@
     "s03-sandwich-shop",
     "s04-millionaire",
     "s05-no-plan",
+    "s05b-not-one-part",
     "s06-duck-river",
     "s07-huge",
     "s08-stupid",
