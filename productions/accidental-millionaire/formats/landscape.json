@@ -1,0 +1,32 @@
+{
+  "ratio": "16:9",
+  "native_design": "16:9",
+  "width": 1280,
+  "height": 720,
+  "shots": [],
+  "cast_inventory": [],
+  "caption": {
+    "profile": "b6-landscape-native-archivo-black-v1",
+    "native_design": "16:9",
+    "font_family": "Archivo Black",
+    "font_file": "fonts/ArchivoBlack.ttf",
+    "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "font_size": 47,
+    "stroke": 4,
+    "fill": "#ffffff",
+    "stroke_fill": "#171319",
+    "supersampling": 3,
+    "resample": "lanczos",
+    "anchor": "ms",
+    "side": 44,
+    "switch": "hard_cut",
+    "autoshrink": false,
+    "pop": false,
+    "baseline": 620,
+    "band": [
+      568,
+      664
+    ],
+    "native_layout_reason": ""
+  }
+}
