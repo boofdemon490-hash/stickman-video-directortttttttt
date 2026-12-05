@@ -1,0 +1,507 @@
+{
+ "source": "ElevenLabs eleven_multilingual_v2 alignment",
+ "voice_id": "Qziuou6kCJ2R3w53L2Zs",
+ "generation_id": "VhyWg6HdtQrWX4IINtMD",
+ "words": [
+  {
+   "text": "This",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "text": "is",
+   "start": 0.279,
+   "end": 0.36
+  },
+  {
+   "text": "Gus",
+   "start": 0.441,
+   "end": 0.743
+  },
+  {
+   "text": "Pickett.",
+   "start": 0.836,
+   "end": 1.312
+  },
+  {
+   "text": "Right",
+   "start": 1.521,
+   "end": 1.765
+  },
+  {
+   "text": "now,",
+   "start": 1.811,
+   "end": 2.159
+  },
+  {
+   "text": "Gus",
+   "start": 2.31,
+   "end": 2.659
+  },
+  {
+   "text": "is",
+   "start": 2.728,
+   "end": 2.856
+  },
+  {
+   "text": "sitting",
+   "start": 2.902,
+   "end": 3.17
+  },
+  {
+   "text": "on",
+   "start": 3.228,
+   "end": 3.297
+  },
+  {
+   "text": "top",
+   "start": 3.355,
+   "end": 3.634
+  },
+  {
+   "text": "of",
+   "start": 3.704,
+   "end": 3.762
+  },
+  {
+   "text": "forty",
+   "start": 3.831,
+   "end": 4.168
+  },
+  {
+   "text": "thousand",
+   "start": 4.284,
+   "end": 4.795
+  },
+  {
+   "text": "rubber",
+   "start": 4.865,
+   "end": 5.12
+  },
+  {
+   "text": "ducks.",
+   "start": 5.19,
+   "end": 5.735
+  },
+  {
+   "text": "Two",
+   "start": 6.118,
+   "end": 6.293
+  },
+  {
+   "text": "months",
+   "start": 6.362,
+   "end": 6.548
+  },
+  {
+   "text": "ago,",
+   "start": 6.571,
+   "end": 6.92
+  },
+  {
+   "text": "he",
+   "start": 6.978,
+   "end": 7.059
+  },
+  {
+   "text": "had",
+   "start": 7.129,
+   "end": 7.256
+  },
+  {
+   "text": "forty-three",
+   "start": 7.349,
+   "end": 7.872
+  },
+  {
+   "text": "dollars,",
+   "start": 7.93,
+   "end": 8.452
+  },
+  {
+   "text": "a",
+   "start": 8.626,
+   "end": 8.684
+  },
+  {
+   "text": "broken",
+   "start": 8.754,
+   "end": 9.067
+  },
+  {
+   "text": "fridge,",
+   "start": 9.137,
+   "end": 9.741
+  },
+  {
+   "text": "and",
+   "start": 10.066,
+   "end": 10.205
+  },
+  {
+   "text": "a",
+   "start": 10.263,
+   "end": 10.298
+  },
+  {
+   "text": "job",
+   "start": 10.356,
+   "end": 10.588
+  },
+  {
+   "text": "making",
+   "start": 10.658,
+   "end": 10.913
+  },
+  {
+   "text": "sandwiches",
+   "start": 10.983,
+   "end": 11.494
+  },
+  {
+   "text": "for",
+   "start": 11.54,
+   "end": 11.633
+  },
+  {
+   "text": "people",
+   "start": 11.691,
+   "end": 11.947
+  },
+  {
+   "text": "who",
+   "start": 11.981,
+   "end": 12.086
+  },
+  {
+   "text": "never",
+   "start": 12.202,
+   "end": 12.469
+  },
+  {
+   "text": "said",
+   "start": 12.55,
+   "end": 12.783
+  },
+  {
+   "text": "thank",
+   "start": 12.899,
+   "end": 13.131
+  },
+  {
+   "text": "you.",
+   "start": 13.189,
+   "end": 13.526
+  },
+  {
+   "text": "By",
+   "start": 13.967,
+   "end": 14.118
+  },
+  {
+   "text": "the",
+   "start": 14.153,
+   "end": 14.222
+  },
+  {
+   "text": "end",
+   "start": 14.292,
+   "end": 14.42
+  },
+  {
+   "text": "of",
+   "start": 14.466,
+   "end": 14.512
+  },
+  {
+   "text": "this",
+   "start": 14.559,
+   "end": 14.686
+  },
+  {
+   "text": "story,",
+   "start": 14.744,
+   "end": 15.395
+  },
+  {
+   "text": "he'll",
+   "start": 15.546,
+   "end": 15.708
+  },
+  {
+   "text": "be",
+   "start": 15.754,
+   "end": 15.813
+  },
+  {
+   "text": "a",
+   "start": 15.847,
+   "end": 15.871
+  },
+  {
+   "text": "millionaire.",
+   "start": 15.929,
+   "end": 16.579
+  },
+  {
+   "text": "And",
+   "start": 17.275,
+   "end": 17.415
+  },
+  {
+   "text": "here's",
+   "start": 17.473,
+   "end": 17.67
+  },
+  {
+   "text": "the",
+   "start": 17.705,
+   "end": 17.775
+  },
+  {
+   "text": "thing.",
+   "start": 17.821,
+   "end": 18.227
+  },
+  {
+   "text": "He",
+   "start": 18.471,
+   "end": 18.576
+  },
+  {
+   "text": "didn't",
+   "start": 18.611,
+   "end": 18.785
+  },
+  {
+   "text": "plan",
+   "start": 18.82,
+   "end": 19.075
+  },
+  {
+   "text": "any",
+   "start": 19.156,
+   "end": 19.284
+  },
+  {
+   "text": "of",
+   "start": 19.33,
+   "end": 19.4
+  },
+  {
+   "text": "it.",
+   "start": 19.446,
+   "end": 19.772
+  },
+  {
+   "text": "Not",
+   "start": 20.155,
+   "end": 20.34
+  },
+  {
+   "text": "one",
+   "start": 20.422,
+   "end": 20.7
+  },
+  {
+   "text": "single",
+   "start": 20.816,
+   "end": 21.2
+  },
+  {
+   "text": "part.",
+   "start": 21.234,
+   "end": 21.71
+  },
+  {
+   "text": "Every",
+   "start": 22.035,
+   "end": 22.326
+  },
+  {
+   "text": "good",
+   "start": 22.372,
+   "end": 22.535
+  },
+  {
+   "text": "thing",
+   "start": 22.57,
+   "end": 22.744
+  },
+  {
+   "text": "that",
+   "start": 22.779,
+   "end": 22.895
+  },
+  {
+   "text": "happened",
+   "start": 22.941,
+   "end": 23.266
+  },
+  {
+   "text": "to",
+   "start": 23.289,
+   "end": 23.336
+  },
+  {
+   "text": "Gus",
+   "start": 23.417,
+   "end": 23.8
+  },
+  {
+   "text": "happened",
+   "start": 23.87,
+   "end": 24.195
+  },
+  {
+   "text": "because",
+   "start": 24.23,
+   "end": 24.474
+  },
+  {
+   "text": "he",
+   "start": 24.497,
+   "end": 24.555
+  },
+  {
+   "text": "made",
+   "start": 24.636,
+   "end": 24.822
+  },
+  {
+   "text": "a",
+   "start": 24.857,
+   "end": 24.88
+  },
+  {
+   "text": "mistake.",
+   "start": 24.915,
+   "end": 25.577
+  },
+  {
+   "text": "A",
+   "start": 26.018,
+   "end": 26.111
+  },
+  {
+   "text": "huge,",
+   "start": 26.227,
+   "end": 26.83
+  },
+  {
+   "text": "stupid,",
+   "start": 26.947,
+   "end": 27.515
+  },
+  {
+   "text": "beautiful",
+   "start": 27.597,
+   "end": 28.096
+  },
+  {
+   "text": "mistake.",
+   "start": 28.142,
+   "end": 28.746
+  },
+  {
+   "text": "So",
+   "start": 29.257,
+   "end": 29.385
+  },
+  {
+   "text": "let's",
+   "start": 29.443,
+   "end": 29.617
+  },
+  {
+   "text": "go",
+   "start": 29.652,
+   "end": 29.744
+  },
+  {
+   "text": "back",
+   "start": 29.814,
+   "end": 29.988
+  },
+  {
+   "text": "to",
+   "start": 30.046,
+   "end": 30.104
+  },
+  {
+   "text": "where",
+   "start": 30.15,
+   "end": 30.325
+  },
+  {
+   "text": "it",
+   "start": 30.359,
+   "end": 30.417
+  },
+  {
+   "text": "all",
+   "start": 30.452,
+   "end": 30.58
+  },
+  {
+   "text": "started.",
+   "start": 30.65,
+   "end": 31.3
+  },
+  {
+   "text": "A",
+   "start": 31.741,
+   "end": 31.822
+  },
+  {
+   "text": "tiny",
+   "start": 31.904,
+   "end": 32.182
+  },
+  {
+   "text": "apartment.",
+   "start": 32.24,
+   "end": 32.856
+  },
+  {
+   "text": "A",
+   "start": 33.006,
+   "end": 33.076
+  },
+  {
+   "text": "very",
+   "start": 33.146,
+   "end": 33.355
+  },
+  {
+   "text": "tired",
+   "start": 33.413,
+   "end": 33.749
+  },
+  {
+   "text": "man.",
+   "start": 33.796,
+   "end": 34.272
+  },
+  {
+   "text": "And",
+   "start": 34.446,
+   "end": 34.597
+  },
+  {
+   "text": "one",
+   "start": 34.678,
+   "end": 34.864
+  },
+  {
+   "text": "wrong",
+   "start": 34.91,
+   "end": 35.178
+  },
+  {
+   "text": "click.",
+   "start": 35.259,
+   "end": 36.547
+  }
+ ]
+}

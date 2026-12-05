@@ -3,8 +3,8 @@
   "style": "B6",
   "renderer": "b6-production-v1",
   "purpose": "production",
-  "stage": "needs_authoring",
-  "duration": null,
+  "stage": "authored",
+  "duration": 36.6,
   "fps": 30,
   "scene": "scene.py",
   "story": "story.json",
@@ -12,7 +12,13 @@
   "formats": {
     "16:9": "formats/landscape.json"
   },
-  "voice": null,
+  "voice": {
+    "name": "ElevenLabs The Pharaoh 3 - Energetic, Lively & Cheerful (Qziuou6kCJ2R3w53L2Zs) + music/SFX mix",
+    "path": "audio/cold-open-mix.wav",
+    "sha256": "c336c2a70f33c78c616563e7d1e9635760747a69aff1dfe29d6801c0a3fcf777",
+    "speed": 1,
+    "source": "Narration generation VhyWg6HdtQrWX4IINtMD (eleven_multilingual_v2, native settings, original speed); mixed by tools/mix_audio.py; credits in audio/sound-credits.json"
+  },
   "bindings": null,
   "character_system": {
     "schema": "b6-character-system/1",
@@ -30,12 +36,21 @@
     "b6_iteration.py",
     "b6_character_preflight.py",
     "fonts/ArchivoBlack.ttf",
-    "fonts/OFL-ArchivoBlack.txt"
+    "fonts/OFL-ArchivoBlack.txt",
+    "art/layers/apartment-night.png",
+    "art/layers/coins.png",
+    "art/layers/duck-loose-a.png",
+    "art/layers/duck-loose-b.png",
+    "art/layers/duck-mound.png",
+    "art/layers/duck-side.png",
+    "art/layers/duck-tumble.png",
+    "art/layers/sandwich-shop.png",
+    "art/layers/street-dawn.png"
   ],
   "review": {
     "status": "pending",
-    "art": null,
-    "acting": null,
-    "sound": null
+    "art": "New story art generated for this film (ElevenLabs gpt-image-2.5-sunburst, B6 v21b style reference); pending visual review",
+    "acting": "pending",
+    "sound": "pending"
   }
 }

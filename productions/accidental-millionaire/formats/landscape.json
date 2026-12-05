@@ -1,32 +1,197 @@
 {
-  "ratio": "16:9",
-  "native_design": "16:9",
-  "width": 1280,
-  "height": 720,
-  "shots": [],
-  "cast_inventory": [],
-  "caption": {
-    "profile": "b6-landscape-native-archivo-black-v1",
-    "native_design": "16:9",
-    "font_family": "Archivo Black",
-    "font_file": "fonts/ArchivoBlack.ttf",
-    "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
-    "font_size": 47,
-    "stroke": 4,
-    "fill": "#ffffff",
-    "stroke_fill": "#171319",
-    "supersampling": 3,
-    "resample": "lanczos",
-    "anchor": "ms",
-    "side": 44,
-    "switch": "hard_cut",
-    "autoshrink": false,
-    "pop": false,
-    "baseline": 620,
-    "band": [
-      568,
-      664
-    ],
-    "native_layout_reason": ""
+ "ratio": "16:9",
+ "native_design": "16:9",
+ "width": 1280,
+ "height": 720,
+ "shots": [
+  {
+   "id": "s01-duck-street",
+   "start": 0.0,
+   "end": 5.95,
+   "composition": "Dawn street, wide: laundromat/bus stop left, duck river spilling from the 2nd-floor window down the stoop centre, near-pavement duck mound right with Gus planted on top (front, deadpan). Independent ducks keep sliding down the facade.",
+   "action": "Gus stands on the mound; on \"forty thousand rubber ducks\" three loose ducks tumble down the mound face and he gives a small deadpan reaction.",
+   "camera": "Lateral track left\u2192right from the bus stop across the duck river, landing on Gus as his name is said (1.35 s), short settle, then slow push-in to a medium-wide.",
+   "transition": "Cut on \"Two months ago\" into the flashback apartment.",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s02-apartment-coins",
+   "start": 5.95,
+   "end": 9.95,
+   "composition": "Night studio apartment: fridge left, table with coins and laptop centre, Gus (three-quarter, mirrored to face the table) standing right of it.",
+   "action": "Defeated Gus lowers his head to the tiny pile of coins on \"forty-three dollars\", then lifts it as the camera finds the dead fridge whose light flickers.",
+   "camera": "Gentle push onto the table/coins, hold, then motivated pan left to the fridge on \"a broken fridge\".",
+   "transition": "Cut on \"and a job\" to the sandwich shop.",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s03-sandwich-shop",
+   "start": 9.95,
+   "end": 13.85,
+   "composition": "Sandwich shop from the customer side: door with brass bell left, counter centre, coffee machine steam right; Gus front, in front of the counter.",
+   "action": "Gus offers a service hand gesture, then on \"never said thank you\" switches to a forced nervous grin with a small head tilt.",
+   "camera": "Lateral track from the empty doorway to Gus, hold, slow push-in on the forced smile.",
+   "transition": "Cut back to the duck street on \"By the end of this story\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s04-millionaire",
+   "start": 13.85,
+   "end": 17.25,
+   "composition": "Back on the dawn street; Gus three-quarter on the mound, van and street end behind.",
+   "action": "Neutral Gus turns smug exactly on \"millionaire\" with a small proud nod.",
+   "camera": "Push-in that accelerates into a landing on \"millionaire\" (16.15 s) and holds.",
+   "transition": "Cut on \"And here's the thing\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s05-no-plan",
+   "start": 17.25,
+   "end": 21.85,
+   "composition": "Medium on Gus (front) on the mound, duck river behind left.",
+   "action": "Nervous Gus shrugs both palms out on \"didn't plan any of it\", lowers them, then tilts his head on \"Not one single part\".",
+   "camera": "Near-static hold with a very slow push for reading the shrug.",
+   "transition": "Cut to the duck river on \"Every good thing\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s06-duck-river",
+   "start": 21.85,
+   "end": 25.9,
+   "composition": "Environment-led: the open 2nd-floor window with ducks pouring out; Gus appears small on the mound only as the tilt lands.",
+   "action": "Ducks keep flowing down the facade; Gus (mirrored three-quarter) looks back toward the window.",
+   "camera": "Hold on the window, then tilt/track down the duck river to the mound, landing with Gus.",
+   "transition": "Cut on \"A huge\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s07-huge",
+   "start": 25.9,
+   "end": 26.95,
+   "composition": "Widest geography: stoop heap, duck river and Gus on the mound in one frame.",
+   "action": "Gus stands looking toward the window.",
+   "camera": "Wide hold with a tiny drift.",
+   "transition": "Cut on \"stupid\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s08-stupid",
+   "start": 26.95,
+   "end": 27.6,
+   "composition": "Close on Gus's face (mirrored three-quarter).",
+   "action": "Shocked face.",
+   "camera": "Close hold.",
+   "transition": "Cut on \"beautiful\".",
+   "protagonist": "present",
+   "asset_inputs": [],
+   "short_cut_reason": "Comic stress cut on the single word \"stupid\"; the face reads instantly and the next cut continues the same close setup."
+  },
+  {
+   "id": "s09-beautiful",
+   "start": 27.6,
+   "end": 29.2,
+   "composition": "Close on Gus (three-quarter facing right).",
+   "action": "Smug face with a small proud nod.",
+   "camera": "Slow push-in.",
+   "transition": "Cut on \"So let's go back\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s10-back-to-window",
+   "start": 29.2,
+   "end": 31.7,
+   "composition": "Street wide, Gus on mound, open window above.",
+   "action": "Gus looks toward the window.",
+   "camera": "Depth dolly up into the open window \u2014 the transition back in time.",
+   "transition": "Cut on \"A tiny apartment\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s11-tiny-apartment",
+   "start": 31.7,
+   "end": 33.0,
+   "composition": "Apartment wide: fridge, table, window, bed; Gus standing by the table.",
+   "action": "Defeated Gus stands still.",
+   "camera": "Slow push.",
+   "transition": "Cut on \"A very tired man\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s12-tired-man",
+   "start": 33.0,
+   "end": 34.45,
+   "composition": "Medium close on Gus by the table.",
+   "action": "Defeated face sinking slightly lower.",
+   "camera": "Slow push.",
+   "transition": "Cut on \"And one wrong click\".",
+   "protagonist": "present",
+   "asset_inputs": []
+  },
+  {
+   "id": "s13-wrong-click",
+   "start": 34.45,
+   "end": 36.6,
+   "composition": "Table with the cracked laptop beside Gus.",
+   "action": "Gus droops further, looking at the laptop.",
+   "camera": "Push from Gus across to the laptop and land on it.",
+   "transition": "End of cold open.",
+   "protagonist": "present",
+   "asset_inputs": []
   }
+ ],
+ "cast_inventory": [
+  {
+   "id": "gus",
+   "role": "Gus Pickett, protagonist",
+   "shot_ids": [
+    "s01-duck-street",
+    "s02-apartment-coins",
+    "s03-sandwich-shop",
+    "s04-millionaire",
+    "s05-no-plan",
+    "s06-duck-river",
+    "s07-huge",
+    "s08-stupid",
+    "s09-beautiful",
+    "s10-back-to-window",
+    "s11-tiny-apartment",
+    "s12-tired-man",
+    "s13-wrong-click"
+   ]
+  }
+ ],
+ "caption": {
+  "profile": "b6-landscape-native-archivo-black-v1",
+  "native_design": "16:9",
+  "font_family": "Archivo Black",
+  "font_file": "fonts/ArchivoBlack.ttf",
+  "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+  "font_size": 47,
+  "stroke": 4,
+  "fill": "#ffffff",
+  "stroke_fill": "#171319",
+  "supersampling": 3,
+  "resample": "lanczos",
+  "anchor": "ms",
+  "side": 44,
+  "switch": "hard_cut",
+  "autoshrink": false,
+  "pop": false,
+  "baseline": 620,
+  "band": [
+   568,
+   664
+  ],
+  "native_layout_reason": "Landscape needs its own band: baseline 620 sits in the lower ground/pavement zone. Faces, props and every gesturing hand (shop offer, shrug) are staged above the band; as in the V44 portrait standard, the band may cross the lower torso, legs or resting hands. Side margin 44, same Archivo Black profile as the portrait standard."
+ }
 }

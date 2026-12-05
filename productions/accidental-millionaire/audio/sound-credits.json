@@ -1,0 +1,304 @@
+{
+ "mix": "audio/cold-open-mix.wav",
+ "narration": "ElevenLabs The Pharaoh 3 (Qziuou6kCJ2R3w53L2Zs), original speed",
+ "used": [
+  {
+   "path": "audio/music/bgm-fluffing-a-duck.mp3",
+   "id": "bgm-fluffing-a-duck",
+   "license": "CC-BY-4.0",
+   "title": "Fluffing a Duck",
+   "local": "(library, not copied)"
+  },
+  {
+   "path": "audio/kresiek-amb-outside/amb_outdoor1_loop.ogg",
+   "id": "kresiek-amb-outside-amb-outdoor1-loop",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/kresiek-amb-outside/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "AMB Outside 1 \u2014 Kresiek The Furry (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "Amb Outdoor1 Loop",
+   "local": "audio/sfx/amb_outdoor1_loop.ogg"
+  },
+  {
+   "path": "audio/the-shop/TheShopCollection_convenience_store_drinks_fridge_drone.wav",
+   "id": "the-shop-theshopcollection-convenience-store-drinks-fridge-drone",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/the-shop/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "The Shop - free OpenGameArt samples \u2014 LEGIT Audio (https://opengameart.org/content/the-shop), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Downloaded original unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "TheShopCollection convenience store drinks fridge drone",
+   "local": "audio/sfx/TheShopCollection_convenience_store_drinks_fridge_drone.wav"
+  },
+  {
+   "path": "audio/artisticdude-swishes/swish-3.wav",
+   "id": "artisticdude-swishes-swish-3",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/artisticdude-swishes/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Swishes Sound Pack \u2014 artisticdude (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "Swish 3",
+   "local": "audio/sfx/swish-3.wav"
+  },
+  {
+   "path": "audio/bart-squeak-toys/squeak toy/squeak toy - squeak1.wav",
+   "id": "bart-squeak-toys-squeak-toy-squeak-toy-squeak1",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/bart-squeak-toys/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Squeak toy sounds - bart (https://opengameart.org/content/squeak-toy-sounds), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "squeak toy   squeak1",
+   "local": "audio/sfx/squeak_toy_-_squeak1.wav"
+  },
+  {
+   "path": "audio/bart-squeak-toys/squeak toy/squeak toy - squeak2.wav",
+   "id": "bart-squeak-toys-squeak-toy-squeak-toy-squeak2",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/bart-squeak-toys/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Squeak toy sounds - bart (https://opengameart.org/content/squeak-toy-sounds), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "squeak toy   squeak2",
+   "local": "audio/sfx/squeak_toy_-_squeak2.wav"
+  },
+  {
+   "path": "audio/bart-squeak-toys/squeak toy/squeak toy - squeak3.wav",
+   "id": "bart-squeak-toys-squeak-toy-squeak-toy-squeak3",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/bart-squeak-toys/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Squeak toy sounds - bart (https://opengameart.org/content/squeak-toy-sounds), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "squeak toy   squeak3",
+   "local": "audio/sfx/squeak_toy_-_squeak3.wav"
+  },
+  {
+   "path": "audio/kenney-rpg/handleCoins.ogg",
+   "id": "kenney-rpg-handle-coins",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/kenney-rpg/original-license-1.txt",
+     "evidence/kenney-rpg/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "RPG Audio \u2014 Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "Handle Coins",
+   "local": "audio/sfx/handleCoins.ogg"
+  },
+  {
+   "path": "audio/kenney-jingles/jingles_PIZZI05.ogg",
+   "id": "kenney-jingles-jingles-pizzi05",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/kenney-jingles/original-license-1.txt",
+     "evidence/kenney-jingles/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Music Jingles \u2014 Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "Jingles Pizzi05",
+   "local": "audio/sfx/jingles_PIZZI05.ogg"
+  },
+  {
+   "path": "audio/kenney-rpg/handleCoins2.ogg",
+   "id": "kenney-rpg-handle-coins2",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/kenney-rpg/original-license-1.txt",
+     "evidence/kenney-rpg/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "RPG Audio \u2014 Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "Handle Coins2",
+   "local": "audio/sfx/handleCoins2.ogg"
+  },
+  {
+   "path": "audio/record-scratch/160909__raccoonanimator__scratch-speed.wav",
+   "id": "record-scratch-160909-raccoonanimator-scratch-speed",
+   "license": {
+    "id": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "evidence_paths": [
+     "licenses/CC-BY-3.0-legalcode.html.txt",
+     "evidence/record-scratch/acquisition.json"
+    ],
+    "attribution_required": true,
+    "attribution": "Scratch Speed.wav \u2014 Racche (formerly Raccoonanimator) (https://opengameart.org/content/scratch-speed), CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/). Downloaded original unchanged.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "160909  raccoonanimator  scratch-speed",
+   "local": "audio/sfx/160909__raccoonanimator__scratch-speed.wav"
+  },
+  {
+   "path": "audio/artisticdude-swishes/swish-7.wav",
+   "id": "artisticdude-swishes-swish-7",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/artisticdude-swishes/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Swishes Sound Pack \u2014 artisticdude (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "Swish 7",
+   "local": "audio/sfx/swish-7.wav"
+  },
+  {
+   "path": "audio/joedeshon-slide-whistle/79671__joedeshon__slide-whistle-down-01.wav",
+   "id": "joedeshon-slide-whistle-79671-joedeshon-slide-whistle-down-01",
+   "license": {
+    "id": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "evidence_paths": [
+     "licenses/CC-BY-3.0-legalcode.html.txt",
+     "evidence/joedeshon-slide-whistle/acquisition.json"
+    ],
+    "attribution_required": true,
+    "attribution": "Slide whistle down - Joe DeShon (joedeshon) (https://opengameart.org/content/slide-whistle-down), CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/). Original audio unchanged.\nOriginal title: slide_whistle_down_01.wav. Original creator page: https://freesound.org/people/joedeshon/sounds/79671/.",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "79671 joedeshon slide whistle down 01",
+   "local": "audio/sfx/79671__joedeshon__slide-whistle-down-01.wav"
+  },
+  {
+   "path": "audio/kenney-jingles/jingles_PIZZI09.ogg",
+   "id": "kenney-jingles-jingles-pizzi09",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/kenney-jingles/original-license-1.txt",
+     "evidence/kenney-jingles/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Music Jingles \u2014 Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "Jingles Pizzi09",
+   "local": "audio/sfx/jingles_PIZZI09.ogg"
+  },
+  {
+   "path": "audio/artisticdude-swishes/swish-10.wav",
+   "id": "artisticdude-swishes-swish-10",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/artisticdude-swishes/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Swishes Sound Pack \u2014 artisticdude (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "Swish 10",
+   "local": "audio/sfx/swish-10.wav"
+  },
+  {
+   "path": "audio/kenney-interface/click_002.ogg",
+   "id": "kenney-interface-click-002",
+   "license": {
+    "id": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence_paths": [
+     "licenses/CC0-1.0-legalcode.html.txt",
+     "evidence/kenney-interface/original-license-1.txt",
+     "evidence/kenney-interface/acquisition.json"
+    ],
+    "attribution_required": false,
+    "attribution": "Interface Sounds \u2014 Kenney (CC0 1.0)",
+    "commercial_use": true,
+    "redistribution": true,
+    "modifications_allowed": true
+   },
+   "title": "Click 002",
+   "local": "audio/sfx/click_002.ogg"
+  }
+ ],
+ "changes": "Excerpted, looped (ambience), gain-staged, faded, music ducked under narration, synchronized to animation events. Door bell is a synthesized tone."
+}

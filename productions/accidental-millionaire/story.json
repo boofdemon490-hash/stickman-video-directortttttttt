@@ -1,5 +1,85 @@
 {
-  "narration": "",
-  "beats": [],
-  "status": "awaiting_story_authoring"
+ "title": "The Man Who Became a Millionaire by Accident \u2014 cold open",
+ "narration": "This is Gus Pickett. Right now, Gus is sitting on top of forty thousand rubber ducks. Two months ago, he had forty-three dollars, a broken fridge, and a job making sandwiches for people who never said thank you. By the end of this story, he'll be a millionaire. And here's the thing. He didn't plan any of it. Not one single part. Every good thing that happened to Gus happened because he made a mistake. A huge, stupid, beautiful mistake. So let's go back to where it all started. A tiny apartment. A very tired man. And one wrong click.",
+ "status": "authored",
+ "beats": [
+  {
+   "start": 0.0,
+   "end": 5.95,
+   "shot": "s01-duck-street",
+   "action": "Gus stands on the mound; on \"forty thousand rubber ducks\" three loose ducks tumble down the mound face and he gives a small deadpan reaction."
+  },
+  {
+   "start": 5.95,
+   "end": 9.95,
+   "shot": "s02-apartment-coins",
+   "action": "Defeated Gus lowers his head to the tiny pile of coins on \"forty-three dollars\", then lifts it as the camera finds the dead fridge whose light flickers."
+  },
+  {
+   "start": 9.95,
+   "end": 13.85,
+   "shot": "s03-sandwich-shop",
+   "action": "Gus offers a service hand gesture, then on \"never said thank you\" switches to a forced nervous grin with a small head tilt."
+  },
+  {
+   "start": 13.85,
+   "end": 17.25,
+   "shot": "s04-millionaire",
+   "action": "Neutral Gus turns smug exactly on \"millionaire\" with a small proud nod."
+  },
+  {
+   "start": 17.25,
+   "end": 21.85,
+   "shot": "s05-no-plan",
+   "action": "Nervous Gus shrugs both palms out on \"didn't plan any of it\", lowers them, then tilts his head on \"Not one single part\"."
+  },
+  {
+   "start": 21.85,
+   "end": 25.9,
+   "shot": "s06-duck-river",
+   "action": "Ducks keep flowing down the facade; Gus (mirrored three-quarter) looks back toward the window."
+  },
+  {
+   "start": 25.9,
+   "end": 26.95,
+   "shot": "s07-huge",
+   "action": "Gus stands looking toward the window."
+  },
+  {
+   "start": 26.95,
+   "end": 27.6,
+   "shot": "s08-stupid",
+   "action": "Shocked face."
+  },
+  {
+   "start": 27.6,
+   "end": 29.2,
+   "shot": "s09-beautiful",
+   "action": "Smug face with a small proud nod."
+  },
+  {
+   "start": 29.2,
+   "end": 31.7,
+   "shot": "s10-back-to-window",
+   "action": "Gus looks toward the window."
+  },
+  {
+   "start": 31.7,
+   "end": 33.0,
+   "shot": "s11-tiny-apartment",
+   "action": "Defeated Gus stands still."
+  },
+  {
+   "start": 33.0,
+   "end": 34.45,
+   "shot": "s12-tired-man",
+   "action": "Defeated face sinking slightly lower."
+  },
+  {
+   "start": 34.45,
+   "end": 36.6,
+   "shot": "s13-wrong-click",
+   "action": "Gus droops further, looking at the laptop."
+  }
+ ]
 }

@@ -1,5 +1,1 @@
-{
-  "schema": "b6-character-registry/1",
-  "actors": [],
-  "rigid_cast": []
-}
+{"schema":"b6-character-registry/1","actors":[{"id":"gus","package":"characters/gus","views":["front","three_quarter"]}],"rigid_cast":[]}
