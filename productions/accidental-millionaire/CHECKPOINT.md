@@ -19,9 +19,16 @@
 - After narration ≈ 13,900 credits left ≈ ~70 images at most, no retries
 - Higgsfield: 10 credits (free plan) — not usable for this
 
-## Pending — user decisions
-1. Approve the script words (narration is paid; words lock after this)
-2. Credit plan for art (see chat)
+## Progress (option B approved: preview first, full film after credit top-up)
+- Script approved (script.md, ~2,870 words)
+- Cold open narrated with Pharaoh 3: audio/cold-open-pharaoh3.mp3 (36.6 s), mixed to audio/cold-open-mix.wav (music Fluffing a Duck CC-BY, SFX, ambience; credits in audio/sound-credits.json)
+- Gus painted (6 heads, 2 bodies) and bound as characters/gus (tools/build_gus.py); street/apartment/shop plates + duck props in art/layers
+- scene.py: 13 shots for 0–36.6 s; draft-01 (0.5 scale) passes all 1,098 frames technically
+- Repairs after draft review: s10 window push reframed (arm was clipped); duck summit so Gus sits ON the pile; shop offer gesture and s04 hands staged above caption band
+- Limb weight vs V44 at matched head width: V44 arm ≈0.023×head, hand r ≈0.05×head; Gus 0.031 / 0.058 (slightly heavier, as standard wants)
+- Native preview outputs/preview-01 (0–21.85 s) rendering
 
-## Next action after approval
-Look brief + character sheets for Gus → fixed-camera rig/contact test → narrate cold open + Ch1 → ~20 s native 16:9 preview → 35-item review → show user.
+## Pending
+1. Review preview-01 against the 35-item matrix, then show the user
+2. User tops up ElevenLabs credits → narrate chapters 1–9 + closing (~14.8k chars), paint remaining cast/sets
+3. Workflow tip: run with PYTHONPYCACHEPREFIX outside the project (run.py rejects __pycache__ reads)
